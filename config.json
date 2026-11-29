@@ -1,0 +1,85 @@
+{
+  "calendar_name": "Morning Briefing",
+  "timezone": "Europe/London",
+  "days_ahead": 7,
+  "home": {
+    "name": "EN10",
+    "lat": 51.7382,
+    "lon": -0.0231
+  },
+  "office": {
+    "name": "PSL office (EN3 7PY)",
+    "lat": 51.6595,
+    "lon": -0.027
+  },
+  "leave_for_office_at": "07:30",
+  "frost_below_c": 1,
+  "site_alert_gust_mph": 40,
+  "site_alert_rain_mm": 10,
+  "bins": {
+    "first_collection": "2026-12-02",
+    "every_weeks": 2,
+    "label": "Bin day"
+  },
+  "wedding": {
+    "date": "2027-03-13",
+    "label": "Wedding"
+  },
+  "milestones": [
+    {
+      "days_before": 100,
+      "text": "100 days to the wedding!"
+    },
+    {
+      "days_before": 60,
+      "text": "Confirm final guest numbers"
+    },
+    {
+      "days_before": 30,
+      "text": "Final payments to suppliers"
+    },
+    {
+      "days_before": 14,
+      "text": "Last dress fitting / collect suits"
+    },
+    {
+      "days_before": 7,
+      "text": "Collect rings, confirm timings"
+    },
+    {
+      "days_before": 1,
+      "text": "Tomorrow's the big day!"
+    }
+  ],
+  "spurs": {
+    "espn_team_id": "367",
+    "short_name": "Spurs"
+  },
+  "jontec": {
+    "shop_domain": "mwk3-bm5xy0-2r.myshopify.com"
+  },
+  "frankie": {
+    "arrive_by": "07:30",
+    "harlow_office": {
+      "name": "Harlow (CM20)",
+      "lat": 51.7757,
+      "lon": 0.1028
+    },
+    "london_office": {
+      "name": "London (W1G 9DN)",
+      "lat": 51.517375,
+      "lon": -0.143721
+    },
+    "station": {
+      "name": "Broxbourne",
+      "tfl_id": "1000583"
+    },
+    "walk_to_station_mins": 20,
+    "london_keyword": "London",
+    "off_keywords": [
+      "Off Work",
+      "Annual Leave",
+      "Holiday"
+    ]
+  }
+}
